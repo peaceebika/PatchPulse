@@ -1,0 +1,9 @@
+{
+ "name":"PatchPulse","short_name":"PatchPulse","description":"Staying connected to your patch cycle.",
+ "id":"./","scope":"./","start_url":"./","display":"standalone","background_color":"#f6f8f4","theme_color":"#146c60",
+ "icons":[
+ {"src":"./pulse-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+ {"src":"./pulse-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+ {"src":"./pulse-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}
