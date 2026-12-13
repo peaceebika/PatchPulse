@@ -40,6 +40,3 @@ GitHub Pages publishes the contents of `docs/` on the `main` branch. This reposi
 | [docs/sw.js](./docs/sw.js) | Service worker for offline caching |
 | [docs/DM-Sans-LICENSE.txt](./docs/DM-Sans-LICENSE.txt) | Font license |
 
-To preview the published build from the repository root with Python 3 installed, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and open http://127.0.0.1:8000/.
-
-For an update, build the source project, copy the production output directly into `docs/`, preserve the font license and push the reviewed changes to `main`. Check [GitHub Actions](https://github.com/peaceebika/PatchPulse/actions) for deployment status.
